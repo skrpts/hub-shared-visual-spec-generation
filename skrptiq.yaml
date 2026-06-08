@@ -3,7 +3,7 @@ id: "a8ee94d5-a20c-414a-a882-a8d3e9b9f6ab"
 name: "visual-spec-generation"
 display_name: "Visual Spec Generation"
 description: "Generates specifications for data visualisations, charts, and diagrams from analytical results"
-version: "1.0.1"
+version: "1.0.2"
 engine: ">=0.1.0"
 author:
   name: "skrptiq"
@@ -14,6 +14,8 @@ category: "shared"
 tags:
   - "shared"
   - "skill"
+dependencies: []
+
 contents:
   skills: 1
   prompts: 0
